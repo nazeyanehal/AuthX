@@ -1,0 +1,100 @@
+ALL RIGHTS RESERVED LICENSE
+
+AuthX — Intelligent Medical Image Authentication and Copyright Protection
+System using Invisible Watermarking and IoT
+
+Copyright (c) 2026 Nazeya Nehal, Sohini Kundu, and Nisha Vidyarthi.
+All Rights Reserved.
+
+Copyright Registration Status:
+  Application filed with the Copyright Office, Government of India
+  Filing Date:   09 July 2026
+  Diary Number:  SW-31967/2026-CO
+
+------------------------------------------------------------------------------
+1. GRANT OF RIGHTS
+------------------------------------------------------------------------------
+This repository, including but not limited to all source code, firmware,
+hardware designs, circuit diagrams, documentation, diagrams, screenshots,
+project reports, and any other associated creative or technical works
+(collectively, the "Work"), is the original work of the authors named above.
+
+NO LICENSE, right, or permission — express or implied — is granted to any
+person or entity to copy, reproduce, distribute, publish, transmit, sell,
+sublicense, rent, lease, lend, modify, adapt, translate, reverse engineer,
+decompile, disassemble, or create derivative works based upon the Work, in
+whole or in part, except as expressly set out in Section 2 below.
+
+------------------------------------------------------------------------------
+2. PERMITTED USE
+------------------------------------------------------------------------------
+Subject to the restrictions in Section 3, the following limited uses are
+permitted without prior written consent:
+
+  a) VIEWING — Viewing and reading the Work as published in this public
+     repository for personal, educational, or evaluative reference (e.g. by
+     recruiters, academic reviewers, examiners, or collaborators reviewing
+     the authors' work).
+
+  b) FORKING FOR REVIEW — Forking or cloning the repository strictly for
+     the purpose of local, non-distributed review, provided no part of the
+     Work is redistributed, published, deployed, or incorporated into any
+     other project, product, or publication.
+
+  c) ACADEMIC CITATION — Citing this Work in academic papers, theses, or
+     reports with proper attribution to the authors and institution
+     (RCC Institute of Information Technology, MAKAUT), without
+     reproducing substantial portions of the source code or documentation.
+
+Any use beyond the above requires prior written permission from the
+authors (see Section 5).
+
+------------------------------------------------------------------------------
+3. RESTRICTIONS
+------------------------------------------------------------------------------
+Except as expressly permitted under Section 2, no person or entity may,
+without prior written permission from the authors:
+
+  - Use the Work, in whole or in part, for commercial purposes;
+  - Distribute, publish, host, or sublicense copies of the Work;
+  - Incorporate the Work, or any derivative of it, into another software
+    product, hardware product, academic submission, or publication;
+  - Remove or alter any copyright, attribution, or proprietary notice
+    contained in the Work;
+  - Use the AuthX name, associated branding, or the authors' names to
+    endorse or promote derived products without prior written consent;
+  - Submit the Work, or any substantial portion of it, as original work
+    for academic credit at any institution other than the authors' own.
+
+------------------------------------------------------------------------------
+4. NO WARRANTY
+------------------------------------------------------------------------------
+THE WORK IS PROVIDED "AS IS", FOR REFERENCE AND EVALUATION PURPOSES ONLY,
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. THIS PROJECT WAS BUILT AS AN ACADEMIC PROTOTYPE AND IS NOT
+CERTIFIED, VALIDATED, OR APPROVED FOR USE IN ANY CLINICAL, DIAGNOSTIC, OR
+PRODUCTION HEALTHCARE ENVIRONMENT. IN NO EVENT SHALL THE AUTHORS BE LIABLE
+FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+------------------------------------------------------------------------------
+5. PERMISSION REQUESTS
+------------------------------------------------------------------------------
+Requests for permission to use, license, or collaborate on any part of this
+Work beyond the scope permitted in Section 2 should be directed to the
+authors via the contact channels listed in the repository's README or
+CREDITS.md file.
+
+------------------------------------------------------------------------------
+6. GOVERNING LAW
+------------------------------------------------------------------------------
+This license is governed by the copyright laws of India, including the
+Copyright Act, 1957, and any international treaties to which India is a
+signatory. The pending copyright registration referenced above (Diary No.
+SW-31967/2026-CO) covers the AuthX system as submitted to the Copyright
+Office, Government of India.
+
+------------------------------------------------------------------------------
+
+For the full copyright and attribution notice, see the "Copyright &
+Intellectual Property" section of README.md.

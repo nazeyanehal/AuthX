@@ -1,0 +1,95 @@
+# ============================================================
+#  AuthX — .gitignore
+#  Python/FastAPI backend + Next.js/React frontend + Arduino/ESP32 firmware
+# ============================================================
+
+# ── Python / FastAPI backend ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# SQLite database (runtime data, not source)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/authx.db
+
+# Runtime-generated image directories (recreated automatically on startup)
+backend/uploads/*
+backend/watermarked/*
+backend/extracted/*
+!backend/uploads/.gitkeep
+!backend/watermarked/.gitkeep
+!backend/extracted/.gitkeep
+
+# ── Node.js / Next.js frontend ────────────────────────────────
+frontend/node_modules/
+node_modules/
+frontend/.next/
+.next/
+frontend/out/
+out/
+frontend/build/
+build/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Next.js typechecking / cache
+*.tsbuildinfo
+next-env.d.ts.bak
+
+# ── Arduino / ESP32 firmware ──────────────────────────────────
+*.hex
+*.bin
+*.elf
+*.map
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+arduino_secrets.h
+
+# ── OS-specific ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ── Editors / IDEs ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Misc ────────────────────────────────────────────────────────
+*.tmp
+*.temp
+.cache/
+coverage/

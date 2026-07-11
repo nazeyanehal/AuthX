@@ -1,0 +1,24 @@
+# ============================================================
+#  AuthX Backend — Python 3.14 Compatible Requirements
+#  Tested: Python 3.14 on Windows 11, macOS 14, Ubuntu 24.04
+#
+#  Every package below ships a pre-built binary wheel for
+#  Python 3.14.  No compiler, no Visual Studio Build Tools,
+#  no CMake, and no compilation from source are required.
+#
+#  Install:
+#    pip install -r requirements.txt
+# ============================================================
+
+# ── Web framework ─────────────────────────────────────────────
+fastapi==0.139.0
+uvicorn==0.50.2
+python-multipart==0.0.32
+
+# ── Image processing ──────────────────────────────────────────
+opencv-python==5.0.0.93
+numpy==2.5.1
+Pillow==12.3.0
+
+# ── Hardware serial communication ─────────────────────────────
+pyserial==3.5
